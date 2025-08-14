@@ -1,5 +1,3 @@
-# Monitor con Errores en OpenSearch y Acción Webhook
-
 Esta entrada muestra cómo crear un **Monitor con errores** en OpenSearch y configurar una acción tipo **Webhook** para alertar vía un sistema externo (por ejemplo, Zendesk).
 
 ## Tabla de contenidos
