@@ -1,6 +1,4 @@
-# Acceso a campos con puntos en Mustache para OpenSearch (`ctx.results`)
-
-## Tabla de Contenidos
+## 📋Tabla de Contenidos
 
 - [Problema](#problema)
 - [Solución](#solución)
